@@ -18,8 +18,14 @@ AI နှင့် AI Coding Agents (Antigravity စသည်) ကို Profess
 - [Master Prompt Template](./03-templates/master-prompt-template.md)
 - [Context Block Template](./03-templates/context-block-template.md)
 - [Senior Laravel & React System Prompt](./03-templates/system-prompt-laravel-react.md)
+- [Senior Golang & Gin System Prompt](./03-templates/system-prompt-golang-gin.md)
+- [Golang & Gin Workspace Rules (`rules.md`)](./03-templates/rules-golang-gin.md)
 
 ### 4. Real-World Case Study: MenuPro
 - [MenuPro Master Prompt](./04-case-studies/menupro/01-master-prompt.md)
 - [Architecture Blueprint](./04-case-studies/menupro/02-architecture-blueprint.md)
 - [Antigravity Workspace Rules (`rules.md`)](./04-case-studies/menupro/rules.md)
+
+#### Case Study 2: PulseHub (Golang + Gin + WebSockets)
+- [PulseHub Master Prompt](./04-case-studies/golang-realtime-service/01-master-prompt.md)
+- [PulseHub Architecture Blueprint](./04-case-studies/golang-realtime-service/02-architecture-blueprint.md)
