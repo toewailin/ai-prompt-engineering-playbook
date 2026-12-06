@@ -10,6 +10,7 @@ AI နှင့် AI Coding Agents (Antigravity စသည်) ကို Profess
 - [02. Context Engineering](./01-framework/02-context.md)
 - [03. Tasks & Action Verbs](./01-framework/03-tasks-action-verbs.md)
 - [04. Constraints & Output Formats](./01-framework/04-constraints-and-formats.md)
+- [05. R-C-T-C-F Visual Map (Mermaid Diagrams)](./01-framework/05-rctcf-visual-map.md)
 
 ### 2. AI Agent IDE Workflow
 - [Plan-First Development Guide (Antigravity)](./02-agent-workflow/01-plan-first-workflow.md)

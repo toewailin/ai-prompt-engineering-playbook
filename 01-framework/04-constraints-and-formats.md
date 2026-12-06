@@ -60,4 +60,4 @@ Provide the response as [Table / Code-only / 3-step breakdown / JSON].
 
 ---
 
-[← Previous: 03. Tasks & Action Verbs](./03-tasks-action-verbs.md) | [Next: Plan-First Agent Workflow →](../02-agent-workflow/01-plan-first-workflow.md)
+[← Previous: 03. Tasks & Action Verbs](./03-tasks-action-verbs.md) | [Next: 05. R-C-T-C-F Visual Map →](./05-rctcf-visual-map.md)
